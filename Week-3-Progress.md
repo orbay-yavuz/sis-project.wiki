@@ -1,3 +1,5 @@
+# Week 3 Progress (09.12 – 18.12)
+
 ## Done
 - Database layer with libpqxx: StudentRepository, one transaction per operation (#12)
 - CRUD commands add / list / update / delete with exit codes (#13)
