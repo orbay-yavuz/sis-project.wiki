@@ -6,3 +6,4 @@
 - [[Week 3 Progress]]
 - [[Architecture]]
 - [[Demo Script]]
+- [[Troubleshooting]]
